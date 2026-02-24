@@ -1,0 +1,43 @@
+@use "./variables" as *;
+
+/*Text Styles*/
+@mixin text-preset-1($color: $grey-500) {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  line-height: 140%;
+  letter-spacing: 0.25px;
+  font-size: 2.25rem;
+  color: $color;
+}
+
+@mixin text-preset-2($color: $grey-500) {
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  line-height: 140%;
+  letter-spacing: 0.25px;
+  font-size: 2.25rem;
+  color: $color;
+}
+
+@mixin text-preset-3($color: $grey-500) {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  line-height: 130%;
+  font-size: 1.25rem;
+  color: $color;
+}
+
+@mixin text-preset-4($color: $grey-500) {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 140%;
+  color: $color;
+}
+
+@mixin text-preset-5($color: $grey-500) {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 0.8125rem;
+  color: $color;
+}
