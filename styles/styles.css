@@ -2,23 +2,39 @@
 /*Neutral*/
 /*Text Styles*/
 body {
-  margin: 2rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 main {
+  margin: 2rem;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 2rem;
 }
 
+footer {
+  margin-top: auto;
+  align-self: center;
+}
+
 .attribution {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 0.8125rem;
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(180, 62%, 55%);
+  border-radius: 0.5rem;
+  padding: 1rem;
   font-size: 11px;
   text-align: center;
+  display: inline-block;
 }
 
 .attribution a {
-  color: hsl(228, 45%, 44%);
+  color: hsl(0, 0%, 100%);
 }
 
 .hero {
