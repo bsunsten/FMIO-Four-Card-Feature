@@ -1,21 +1,21 @@
 @use "./variables" as *;
 
 /*Text Styles*/
-@mixin text-preset-1($color: $grey-500) {
+@mixin text-preset-1($color: $grey-500, $size: 2.25rem) {
   font-family: "Poppins", sans-serif;
   font-weight: 600;
   line-height: 140%;
   letter-spacing: 0.25px;
-  font-size: 2.25rem;
+  font-size: $size;
   color: $color;
 }
 
-@mixin text-preset-2($color: $grey-500) {
+@mixin text-preset-2($color: $grey-500, $size: 2.25rem) {
   font-family: "Poppins", sans-serif;
   font-weight: 200;
   line-height: 140%;
   letter-spacing: 0.25px;
-  font-size: 2.25rem;
+  font-size: $size;
   color: $color;
 }
 
@@ -40,4 +40,14 @@
   font-weight: 400;
   font-size: 0.8125rem;
   color: $color;
+}
+
+@mixin card-bar($color: $orange) {
+  content: "";
+  background-color: $color;
+  height: 6px;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
 }
