@@ -27,7 +27,8 @@ footer {
   color: hsl(0, 0%, 100%);
   background-color: hsl(180, 62%, 55%);
   border-radius: 0.5rem;
-  padding: 1rem;
+  padding-inline: 1rem;
+  padding-block: 0.5rem;
   font-size: 11px;
   text-align: center;
   display: inline-block;
@@ -82,7 +83,7 @@ footer {
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  box-shadow: 2px 2px 10px grey;
+  box-shadow: 13px 13px 48px -10px rgba(0, 0, 0, 0.5);
   border-radius: 0.5rem;
   position: relative;
   padding: 2rem;
@@ -112,7 +113,7 @@ footer {
 .card-red::before {
   content: "";
   background-color: hsl(0, 78%, 62%);
-  height: 6px;
+  height: 4px;
   width: 100%;
   position: absolute;
   top: 0;
@@ -122,7 +123,7 @@ footer {
 .card-blue::before {
   content: "";
   background-color: hsl(212, 86%, 64%);
-  height: 6px;
+  height: 4px;
   width: 100%;
   position: absolute;
   top: 0;
@@ -132,7 +133,7 @@ footer {
 .card-yellow::before {
   content: "";
   background-color: hsl(34, 97%, 64%);
-  height: 6px;
+  height: 4px;
   width: 100%;
   position: absolute;
   top: 0;
@@ -142,7 +143,7 @@ footer {
 .card-cyan::before {
   content: "";
   background-color: hsl(180, 62%, 55%);
-  height: 6px;
+  height: 4px;
   width: 100%;
   position: absolute;
   top: 0;
